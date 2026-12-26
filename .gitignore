@@ -1,0 +1,7 @@
+.env
+server/.env
+server/target/
+web/node_modules/
+web/dist/
+.idea/
+*.iml
